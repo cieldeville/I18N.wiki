@@ -1,0 +1,26 @@
+# I18N Documentation
+
+If you would like to use I18N for your next project and are in search of examples and other documentation material this wiki is the place you have been looking for. Below you will find a list of up-to-date Guides compliant with the scheduled 1.0.0 release of I18N's API.
+***
+## Guides
+
+For end-users:
+» Installing I18N on BungeeCord / Spigot
+
+For developers:
+» Getting started
+» Building a simple translated plugin using I18N
+» Making use of injection functionality
+» Introduction to lazy-loading of translations
+» Using API extensions
+» Implementing a custom locale resolver
+
+For contributors:
+» General contribution guidelines
+» Translating platform adapters into your native language
+» Reporting bugs or errors
+***
+## Reference Material
+
+» Javadocs: https://www.blackypaw.com/docs/i18n/ (always corresponding to the latest public release)
+» Maven Repository: http://repo.blackypaw.com/
