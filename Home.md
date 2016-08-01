@@ -9,7 +9,7 @@ For end-users:
 
 For developers:  
 » [Getting Started](https://github.com/BlackyPaw/I18N/wiki/Getting-Started)  
-» Building a simple translated plugin using I18N  
+» [Building a simple translated plugin using I18N](https://github.com/BlackyPaw/I18N/wiki/Building-a-simple-translated-plugin-using-I18N)  
 » Making use of injection functionality  
 » Introduction to lazy-loading of translations  
 » Using API extensions  
