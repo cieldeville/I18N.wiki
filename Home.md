@@ -21,6 +21,6 @@ For contributors:
 » Reporting bugs or errors  
 ***
 ## Reference Material
-
-» Javadocs: https://www.blackypaw.com/docs/i18n/ (always corresponding to the latest public release)
-» Maven Repository: http://repo.blackypaw.com/
+  
+» Javadocs: https://www.blackypaw.com/docs/i18n/ (always corresponding to the latest public release)  
+» Maven Repository: http://repo.blackypaw.com/  
