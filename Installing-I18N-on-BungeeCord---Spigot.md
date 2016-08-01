@@ -5,7 +5,7 @@ First of all, you will have to find out which version of I18N you need to instal
 Software | Software Version | Required I18N adapter | Required I18N version | Downloadlink
 ---------|------------------|-----------------------|-----------------------|--------------
 BungeeCord | 1.10.X | i18n-bungeecord | 1.0.0 | \<missing\>
-Spigot | 1.10.X | i18n-spigot | 1.0.0 | \<missing\>
+Spigot | 1.10.X | i18n-spigot | 1.0.0 | [SpigotMC Resource](https://www.spigotmc.org/resources/api-i18n-internationalize-your-plugins.22198/history)
 
 Alongside the required version you will find a link to an external website where you can find official releases of I18N. Simply select the version appropriate for the software you're running and you should be ready to go.
 
