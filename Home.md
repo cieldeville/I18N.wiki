@@ -8,7 +8,7 @@ For end-users:
 » [Installing I18N on BungeeCord / Spigot](https://github.com/BlackyPaw/I18N/wiki/Installing-I18N-on-BungeeCord---Spigot)
 
 For developers:  
-» Getting started  
+» [Getting Started](https://github.com/BlackyPaw/I18N/wiki/Getting-Started)
 » Building a simple translated plugin using I18N  
 » Making use of injection functionality  
 » Introduction to lazy-loading of translations  
