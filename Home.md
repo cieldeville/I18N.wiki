@@ -5,7 +5,7 @@ If you would like to use I18N for your next project and are in search of example
 ## Guides
   
 For end-users:  
-» Installing I18N on BungeeCord / Spigot  
+» [Installing I18N on BungeeCord / Spigot](https://github.com/BlackyPaw/I18N/wiki/Installing-I18N-on-BungeeCord---Spigot)
 
 For developers:  
 » Getting started  
