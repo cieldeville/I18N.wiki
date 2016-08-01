@@ -6,7 +6,7 @@ If you would like to use I18N for your next project and are in search of example
   
 For end-users:  
 » [Installing I18N on BungeeCord / Spigot](https://github.com/BlackyPaw/I18N/wiki/Installing-I18N-on-BungeeCord---Spigot)  
-» Configuring I18N
+» [Configuring I18N](https://github.com/BlackyPaw/I18N/wiki/Configuring-I18N)  
 
 For developers:  
 » [Getting Started](https://github.com/BlackyPaw/I18N/wiki/Getting-Started)  
