@@ -1,6 +1,6 @@
 # I18N Documentation
 
-If you would like to use I18N for your next project and are in search of examples and other documentation material this wiki is the place you have been looking for. Below you will find a list of up-to-date Guides compliant with the scheduled 1.0.0 release of I18N's API.
+If you would like to use I18N for your next project and are in search of examples and other documentation material this wiki is the place you have been looking for. Below you will find a list of up-to-date Guides compliant with the current 1.0.0 release of I18N's API.
 ***
 ## Guides
   
