@@ -31,7 +31,7 @@ After you have done so, just import the latest version or the version you requir
         <dependency>
             <groupId>com.blackypaw.mc</groupId>
             <artifactId>i18n-spigot</artifactId>
-            <version>1.0.0</version>
+            <version>1.3.0</version>
             <!-- Do NOT include adapter in Uber jar created by Maven -->
             <scope>provided</scope>
         </dependency>
